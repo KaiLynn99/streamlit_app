@@ -6,3 +6,4 @@ matplotlib
 koreanize-matplotlib
 google-cloud-bigquery
 db-dtypes
+setuptools
